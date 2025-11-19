@@ -67,7 +67,7 @@ Before you begin, ensure you have the following installed:
   - Windows: Extract to `C:\ffmpeg\bin\` or add to PATH
   - macOS: `brew install ffmpeg`
   - Linux: `sudo apt-get install ffmpeg`
-- **Groq API Key** - [Get your API key](https://console.groq.com/)
+<!--- **Groq API Key** - [Get your API key](https://console.groq.com/)-->
 
 ---
 
