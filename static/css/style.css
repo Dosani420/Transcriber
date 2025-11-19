@@ -1,0 +1,45 @@
+:root {
+  --bg: radial-gradient(circle at top, #12172a, #050610 65%);
+}
+
+body {
+  min-height: 100vh;
+  background: var(--bg);
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+.glass-card {
+  background: rgba(6, 9, 22, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+  backdrop-filter: blur(18px);
+}
+
+.form-control,
+.input-group-text {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.form-control:focus {
+  box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+#transcriptText {
+  max-height: 280px;
+  overflow-y: auto;
+  line-height: 1.6;
+}
+
+#segmentsList .segment {
+  border-left: 3px solid rgba(13, 110, 253, 0.6);
+  padding-left: 0.75rem;
+  margin-bottom: 1rem;
+  color: #f1f5f9;
+}
+
+#segmentsList .segment small {
+  color: #94a3b8;
+}
+
